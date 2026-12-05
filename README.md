@@ -1,1 +1,1 @@
-# Project-Vanguard-A-B
+# vanguard-ab-test
