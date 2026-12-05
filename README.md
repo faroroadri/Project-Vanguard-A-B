@@ -1,4 +1,4 @@
-# Persona 1 – EDA y limpieza de los datos de navegación (web_data)
+# Ilaria – EDA y limpieza de los datos de navegación (web_data)
 Fecha: 05/12/2026 · Notebook: notebooks/01_eda_web_data.ipynb · Output: data/processed/web_data_clean.csv
 
 ## Qué contienen los datos
