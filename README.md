@@ -26,6 +26,6 @@ Registro de la navegación de los clientes en el proceso digital. Cada fila es u
 - Se eliminan solo los errores de registro (duplicados exactos).
 - Retrocesos y confirmaciones incompletas NO se eliminan: reflejan comportamiento real y son lo que queremos medir.
 
-## Lo que necesito de la Persona 2
+## Lo que necesito de Adriana
 - Tabla con client_id (tipo int64) y variation (Control/Test), sin duplicados de client_id.
 - Siguiente paso: cruzar web_data_clean con experiment_clients por client_id. Los clientes sin grupo asignado quedarán fuera del análisis A/B.
